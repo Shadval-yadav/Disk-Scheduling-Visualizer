@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Link, useLocation } from 'react-router-dom';
 import { Toaster } from 'react-hot-toast';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Home from './pages/Home';
 import Simulator from './pages/Simulator';
 import { HardDrive, Activity, Moon, Sun, Menu, X } from 'lucide-react';
@@ -102,6 +103,7 @@ function App() {
         </Routes>
       </Layout>
       <Toaster position="bottom-right" />
+      <SpeedInsights />
     </Router>
   );
 }
